@@ -1,0 +1,7 @@
+touch .gitignore
+nano .gitignore
+
+__pycache__/
+*.pyc
+.env
+
